@@ -1,6 +1,6 @@
 # Thinking Log
 
-This log shows how I think through the project: the questions I ask, how I work through them, and what I do as a result. Results and charts are in the [README](README.md) and the [notebooks](notebooks/).
+This log shows how I think through the project: the questions I ask, how I work through them, and what I do as a result. Results and charts are in [analysis-steps.md](analysis-steps.md).
 
 ---
 
