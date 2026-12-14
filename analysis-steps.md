@@ -77,3 +77,29 @@ What was done at each step, the results, and the charts. The code is in [noteboo
 **Answer to Sub-question 1 so far: partly.** The penalty lines up with how patients experience the hospital, but not clearly with patient deaths or patient safety.
 
 **Notebook:** [03_agreement.ipynb](notebooks/03_agreement.ipynb)
+
+---
+
+## Step 5: Can the patient survey result be trusted?
+**Data:** the combined table (survey score, response rate, completed surveys)
+
+The patient survey was the strongest sign of agreement in Step 4, but the median response rate is 17%, so the result could partly reflect who answered (response bias).
+
+- Hospitals with few surveys are not the issue: CMS only publishes survey scores for hospitals with enough completed surveys (the fewest among Texas hospitals with a score is 104).
+- Response rate and survey score move together strongly (correlation 0.50): hospitals where more patients answer get higher scores. The direction is unclear; more satisfied patients may simply be more willing to answer.
+- Penalized hospitals have slightly lower response rates (median 16% vs 19% among hospitals large enough to judge), though this difference could still be chance.
+
+![Response rate vs survey score](images/07_response_rate_vs_score.png)
+
+- Comparing hospitals with similar response rates (a regression that holds response rate constant), the survey gap shrinks:
+
+| Hospitals | Survey gap (penalized minus not) | Gap at the same response rate | Still unlikely to be chance? |
+|---|---|---|---|
+| Large enough to judge (167) | -2.0 points | -1.4 points | Yes (p = 0.03) |
+| All with a survey score (212) | -2.2 points | -0.9 points | No (p = 0.11) |
+
+- **Triangulation:** the survey (opinion) says penalized hospitals are somewhat worse; the records (deaths, patient safety) mostly do not.
+
+**What this means for Sub-question 1:** the agreement between the penalty and patient experience is real but smaller than it first looked, and record-based outcomes do not back it up. The penalty reflects part of quality, mainly how patients experience their stay.
+
+**Notebook:** [04_response_bias.ipynb](notebooks/04_response_bias.ipynb)

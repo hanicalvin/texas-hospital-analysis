@@ -62,7 +62,7 @@ This log shows how I think through the project: the questions I ask, how I work 
 
 ---
 
-## Checkpoint 3: Combining the data and the first comparison (Steps 3 and 4)
+## Checkpoint 3: Combining the data, the first comparison, and checking it (Steps 3 to 5)
 
 ### Questions I asked
 - **How do I turn six condition rows into one readmission number per hospital?** → Options were the average ratio, the number of conditions above 1, or the actual penalty. I chose the actual penalty, because my question is about the penalty itself.
@@ -76,8 +76,12 @@ This log shows how I think through the project: the questions I ask, how I work 
 - Patient survey response rates are low (median 17%), which backed up my response-bias concern with data.
 - "Not penalized" did not mean "good": many of those hospitals were too small to be judged. Comparing all hospitals would have compared small hospitals with large ones, so I repeated the comparison with hospitals large enough to judge.
 
+- Step 4 only answered Sub-question 1, and its strongest result came from the patient survey. Before moving on, I wanted to check whether that result holds up, so I tested the response-bias concern I raised at the start.
+- The survey result held up only partly: hospitals where more patients answer get higher scores, and once response rate is held constant, the gap between penalized and unpenalized hospitals gets smaller. Raising the concern early is what made this check possible.
+
 ### Decisions
 - Use the actual penalty, not an average of ratios.
 - Use the hospital-wide death rate as the main death measure, because it covers 96% of hospitals.
 - Compare hospitals with at least 3 eligible conditions so both groups can be judged fairly.
 - Keep Texas-only versions of the large CMS files in the repository.
+- Treat the survey agreement as real but modest, and report it next to the record-based results rather than on its own.
