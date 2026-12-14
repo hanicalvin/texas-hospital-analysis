@@ -1,0 +1,6 @@
+peer_group,hospitals,low_income_share,avg_readmission_ratio,share_penalized,median_penalty_pct
+1,72,0.111,0.999,0.88,0.24
+2,55,0.165,1.004,0.89,0.39
+3,19,0.209,1.002,0.84,0.38
+4,17,0.262,1.018,0.94,0.27
+5,9,0.347,1.011,0.78,0.04

@@ -1,0 +1,9 @@
+measure (% of adults),penalized (median),not penalized (median),p,r with readmission ratio,r with penalty,r with low-income share
+Heart disease,5.4,5.4,0.63,-0.0,0.06,0.51
+COPD,5.5,5.6,0.35,-0.02,0.06,0.38
+Diabetes,12.5,12.8,0.92,0.04,0.01,0.64
+Obesity,35.4,37.3,0.12,-0.04,-0.03,0.52
+Smoking,12.7,13.0,0.09,-0.02,0.02,0.48
+Fair or poor health,21.8,21.8,0.68,0.04,0.01,0.71
+No health insurance,16.8,16.8,0.77,0.01,-0.06,0.56
+Disability,31.3,32.9,0.44,-0.02,0.01,0.6
