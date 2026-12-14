@@ -103,3 +103,34 @@ The patient survey was the strongest sign of agreement in Step 4, but the median
 **What this means for Sub-question 1:** the agreement between the penalty and patient experience is real but smaller than it first looked, and record-based outcomes do not back it up. The penalty reflects part of quality, mainly how patients experience their stay.
 
 **Notebook:** [04_response_bias.ipynb](notebooks/04_response_bias.ipynb)
+
+---
+
+## Step 6: Is the penalty about who the hospital treats?
+**Data:** HRRP Supplemental Data File (low-income share, peer groups, readmission ratios), Hospital General Information (ownership, county), CDC PLACES county data
+
+**Patient mix measure:** the share of a hospital's Medicare stays where the patient also has full Medicaid (the "dual proportion", a sign of low income). CMS sorts hospitals into 5 peer groups by this share and compares each hospital only with its own group.
+
+- **Low-income patients raise readmission ratios a little.** Hospitals with more low-income patients have slightly higher readmission ratios (correlation 0.18).
+- **But the penalty does not follow patient mix.** Among hospitals large enough to judge, penalized and unpenalized hospitals have the same low-income share (16.7% vs 16.8%), and penalty size is unrelated to it. Peer group 5, with the most low-income patients, has the lowest median penalty (0.04%). The peer-group rule largely cancels out the effect.
+- Across all hospitals, unpenalized hospitals seemed to have fewer low-income patients (12% vs 17%), but that came from small hospitals, the same issue as in Step 4.
+
+![Peer groups](images/08_peer_groups.png)
+
+| Peer group | Hospitals | Low-income share | Avg readmission ratio | Share penalized | Median penalty |
+|---|---|---|---|---|---|
+| 1 (fewest) | 72 | 11% | 0.999 | 88% | 0.24% |
+| 2 | 55 | 17% | 1.004 | 89% | 0.39% |
+| 3 | 19 | 21% | 1.002 | 84% | 0.38% |
+| 4 | 17 | 26% | 1.018 | 94% | 0.27% |
+| 5 (most) | 9 | 35% | 1.011 | 78% | 0.04% |
+
+- **County health does not explain it either.** Using CDC PLACES, each hospital was matched to its county's rates of heart disease, COPD, diabetes, obesity, smoking, poor health, uninsurance and disability. Penalized and unpenalized hospitals sit in counties with the same rates, and none of these is related to readmission ratios or penalties (all correlations between -0.06 and 0.06).
+
+![County health](images/09_county_health.png)
+
+- **Ownership:** for-profit hospitals are penalized most often (95%) and most heavily (median 0.41%), but the difference across ownership types is borderline (p = 0.06) and the groups are small.
+
+**What this means for Sub-question 2:** in Texas, the penalty is not mainly about who hospitals treat, whether measured by patient income or by county health. Limits: county data describes the area, not the actual patients; many hospitals share a county (64 counties for 172 hospitals); social-needs measures such as transportation are not available for Texas in CDC PLACES.
+
+**Notebook:** [05_patient_mix.ipynb](notebooks/05_patient_mix.ipynb)

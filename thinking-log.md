@@ -75,7 +75,6 @@ This log shows how I think through the project: the questions I ask, how I work 
 ### What the results taught me
 - Patient survey response rates are low (median 17%), which backed up my response-bias concern with data.
 - "Not penalized" did not mean "good": many of those hospitals were too small to be judged. Comparing all hospitals would have compared small hospitals with large ones, so I repeated the comparison with hospitals large enough to judge.
-
 - Step 4 only answered Sub-question 1, and its strongest result came from the patient survey. Before moving on, I wanted to check whether that result holds up, so I tested the response-bias concern I raised at the start.
 - The survey result held up only partly: hospitals where more patients answer get higher scores, and once response rate is held constant, the gap between penalized and unpenalized hospitals gets smaller. Raising the concern early is what made this check possible.
 
@@ -85,3 +84,25 @@ This log shows how I think through the project: the questions I ask, how I work 
 - Compare hospitals with at least 3 eligible conditions so both groups can be judged fairly.
 - Keep Texas-only versions of the large CMS files in the repository.
 - Treat the survey agreement as real but modest, and report it next to the record-based results rather than on its own.
+
+---
+
+## Checkpoint 4: Is the penalty about patient mix? (Step 6)
+
+### Questions I asked
+- **Why compare penalized and unpenalized hospitals at all? Is the point that penalties make hospitals better?** → No. The comparison tests whether the penalty label is accurate: if "penalized" really means worse quality, penalized hospitals should also look worse on other measures. Whether penalties make hospitals improve is a different question that needs the same hospitals tracked over several years.
+- **On the survey chart, penalized hospitals were everywhere and unpenalized ones formed a diagonal line. Doesn't that contradict the agreement?** → That chart compared response rate with score, not the two groups. There were 147 penalized dots and only 20 unpenalized ones, and some unpenalized dots were hidden. But the overlap I saw is real: the gap is small, which is why the answer is "partly".
+- **What does "penalized" actually mean?** → A hospital is penalized if its readmission ratio is above its peer group's middle on even one of six conditions (with at least 25 patients). The cut is usually small, so most hospitals get one (71% in Texas).
+- **What do poor patients have to do with it?** → Low-income patients come back more often for reasons outside the hospital (cost of medicine, no transportation, no help at home). The expected readmission rate adjusts for how sick patients are, not how poor, so hospitals serving poor patients could be punished unfairly. CMS's fix is the peer groups.
+- **Why only income? Other things can bring patients back too.** → Income is the only patient-mix number in the CMS files. Testing other factors needs outside data, so I added CDC PLACES county health rates.
+- I first tried to read Sub-question 2 as a continuation of Sub-question 1. They are separate tests of the same main question: one asks whether the penalty matches quality, the other whether something else (patient mix) drives it.
+
+### What the results taught me
+- The concern about poor patients is real but small: they push readmission ratios up a little, and the peer-group rule mostly cancels it out in the penalty.
+- County health had no link to readmissions at all. What matters is who comes into the hospital, not how healthy the area around it is.
+
+### Decisions
+- Use the low-income share and peer groups from the CMS penalty file as the main patient-mix measure.
+- Add CDC PLACES county data to cover "sicker patients", knowing it describes the area rather than the actual patients.
+- Match county names without spaces or capital letters, because the two files write some names differently (e.g. "MC LENNAN" and "McLennan").
+- Report ownership differences but not lean on them, because the result is borderline and the groups are small.

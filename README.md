@@ -20,7 +20,7 @@ Does the HRRP readmission penalty accurately reflect hospital quality in Texas?
 | 3. Combine | Join the files into one row per hospital | Files from Steps 1-2, Complications and Deaths, HCAHPS |
 | 4. Agreement | Compare the penalty with other quality measures | Complications and Deaths; Patient survey (HCAHPS); star ratings |
 | 5. Response bias | Check results with record-based measures only | Same as Step 4 |
-| 6. Patient mix | Compare the penalty with patient population and hospital type | HRRP Supplemental Data File; Hospital General Information; CDC PLACES (optional) |
+| 6. Patient mix | Compare the penalty with patient population and hospital type | HRRP Supplemental Data File; Hospital General Information; CDC PLACES |
 | 7. Conclusion | Answer the question, state limitations, build a dashboard | Tableau Public |
 
 Progress and results for each step: [analysis-steps.md](analysis-steps.md)
@@ -36,6 +36,7 @@ Patient experience scores come from surveys and may contain response bias. To re
 - The measures cover different time periods: readmissions 2021-2024, deaths 2022-2025, patient survey 2025
 - The CMS overall star rating partly includes readmissions
 - Many unpenalized hospitals are too small to be judged by the program
+- County health data describes the area around a hospital, not its actual patients
 
 ## Repository structure
 ```
@@ -43,13 +44,14 @@ analysis-steps.md  What was done at each step, with results and charts
 thinking-log.md    The questions I asked and how I worked through them
 notebooks/         Analysis code (Google Colab)
 images/            Charts
-data/raw/          CMS source files (public data; Texas rows only for the largest files)
+data/raw/          CMS and CDC source files (public data; Texas rows only for the largest files)
 data/processed/    Combined table and results
 ```
 
 ## Data sources
 - [CMS Provider Data Catalog](https://data.cms.gov/provider-data/): Hospital General Information; Hospital Readmissions Reduction Program; Complications and Deaths - Hospital; Patient survey (HCAHPS) - Hospital
 - [CMS FY 2026 IPPS Final Rule](https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page): Hospital Readmissions Reduction Program Supplemental Data File
+- [CDC PLACES](https://www.cdc.gov/places/): County Data (GIS Friendly Format), 2025 release
 - [healthdata.gov](https://healthdata.gov/)
 
 ## Tools
