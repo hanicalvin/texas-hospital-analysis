@@ -1,0 +1,6 @@
+measure,penalized_avg,n_penalized,not_penalized_avg,n_not_penalized,p_value,spearman_r,spearman_p,real_difference,group
+Hospital-wide death rate,3.82,190,3.91,66,0.097,0.02,0.81,False,All 268 hospitals
+Patient safety score,0.95,181,0.95,57,0.431,-0.02,0.792,False,All 268 hospitals
+Patient survey score,87.28,172,89.48,40,0.0,-0.28,0.0,True,All 268 hospitals
+Patient survey stars,2.9,172,3.55,40,0.0,-0.28,0.0,True,All 268 hospitals
+CMS overall stars,3.26,171,3.89,28,0.002,-0.34,0.0,True,All 268 hospitals

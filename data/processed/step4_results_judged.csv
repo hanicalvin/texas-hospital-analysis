@@ -1,0 +1,6 @@
+measure,penalized_avg,n_penalized,not_penalized_avg,n_not_penalized,p_value,spearman_r,spearman_p,real_difference,group
+Hospital-wide death rate,3.76,150,3.69,21,0.75,0.17,0.025,False,At least 3 eligible conditions
+Patient safety score,0.95,149,0.97,20,0.456,0.02,0.809,False,At least 3 eligible conditions
+Patient survey score,87.08,147,89.1,20,0.007,-0.28,0.0,True,At least 3 eligible conditions
+Patient survey stars,2.82,147,3.4,20,0.001,-0.27,0.0,True,At least 3 eligible conditions
+CMS overall stars,3.26,149,3.9,20,0.006,-0.35,0.0,True,At least 3 eligible conditions
