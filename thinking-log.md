@@ -106,3 +106,16 @@ This log shows how I think through the project: the questions I ask, how I work 
 - Add CDC PLACES county data to cover "sicker patients", knowing it describes the area rather than the actual patients.
 - Match county names without spaces or capital letters, because the two files write some names differently (e.g. "MC LENNAN" and "McLennan").
 - Report ownership differences but not lean on them, because the result is borderline and the groups are small.
+
+---
+
+## Checkpoint 5: Putting it together (Step 7)
+
+### Questions I asked
+- **So what? What are we actually trying to say?** After Steps 4 to 6, the storyline felt lost in the details. → I rebuilt it as one line: setup (Medicare penalizes most hospitals, and critics have two complaints), question (is "penalized" a fair label for "worse hospital"?), two tests (does the penalty match other quality measures; is it driven by poor patients?), and one answer.
+- **Does the political side matter? Would this project mean something different under different administrations, and how would people in Texas healthcare see it?** → HRRP was created by the Affordable Care Act, the peer-group fix came from a bipartisan 2016 law, and the program is still running and being expanded. So the project is not about a party. It asks whether a government measure does what it says, which people on both sides care about.
+
+### Decisions
+- State the answer in one sentence and support it with the two tests and how widely the penalty is applied.
+- Keep political opinions out of the README and LinkedIn post and keep the framing neutral and data-first.
+- Collect all limitations in one place in the Step 7 write-up.

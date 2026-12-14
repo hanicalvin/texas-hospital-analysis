@@ -134,3 +134,30 @@ The patient survey was the strongest sign of agreement in Step 4, but the median
 **What this means for Sub-question 2:** in Texas, the penalty is not mainly about who hospitals treat, whether measured by patient income or by county health. Limits: county data describes the area, not the actual patients; many hospitals share a county (64 counties for 172 hospitals); social-needs measures such as transportation are not available for Texas in CDC PLACES.
 
 **Notebook:** [05_patient_mix.ipynb](notebooks/05_patient_mix.ipynb)
+
+---
+
+## Step 7: The answer
+
+### Final answer
+**In Texas, Medicare's readmission penalty neither identifies worse hospitals nor punishes hospitals for serving poor patients. It is a narrow measure that almost every hospital fails.**
+
+| Test | What we would expect | What we found |
+|---|---|---|
+| Sub-question 1: Do penalized hospitals look worse on other quality measures? | If the label is accurate, yes | **Mostly no.** Death rates and patient safety are the same. Patient reviews are slightly worse (about 2 points out of 100, 1.4 once response rate is accounted for). The overall star rating is lower, but it already includes readmissions. |
+| Sub-question 2: Is the penalty driven by who hospitals treat? | If the label is unfair, penalized hospitals would have poorer or sicker patients | **No.** Penalized and unpenalized hospitals have the same share of low-income patients (16.7% vs 16.8%) and sit in equally healthy counties. Poorer patients raise readmissions a little, but CMS's peer groups cancel this out. |
+| How well does the label separate hospitals? | A useful label would split hospitals into clearly different groups | **Barely.** 71% of Texas hospitals are penalized, and 88% of those large enough to judge. |
+
+### So what
+- **"Penalized" does not mean "bad hospital."** Patients, families and reporters should not read the penalty as a quality grade.
+- **The old complaint is mostly fixed.** Critics argued the penalty punishes hospitals for serving poor patients. In Texas, the peer-group rule CMS added largely handles this.
+- **The bigger issue is that the label says little.** When almost every hospital is penalized and the penalty does not track deaths or safety, it cannot tell good hospitals from bad ones. Hospital leaders should treat it as a readmission problem to manage, not a verdict on their overall quality.
+
+### Limitations
+- Correlation, not causation: the data is one snapshot, so it cannot show whether penalties make hospitals improve.
+- Texas only, and only the six conditions HRRP covers.
+- The measures cover different time periods (readmissions 2021-2024, deaths 2022-2025, patient survey 2025).
+- Patient survey response rates are low (median 17%), and hospitals with higher response rates get higher scores.
+- The CMS overall star rating partly includes readmissions, so its agreement with the penalty is partly built in.
+- Many unpenalized hospitals are too small to be judged, so most comparisons use the 172 hospitals large enough to judge, leaving only 21 unpenalized hospitals.
+- Patient mix is measured by low income and county health; county data describes the area, not the actual patients, and social needs such as transportation are not available for Texas.

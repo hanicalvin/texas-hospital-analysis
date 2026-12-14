@@ -12,6 +12,14 @@ Does the HRRP readmission penalty accurately reflect hospital quality in Texas?
 1. **Agreement:** Do penalized hospitals also score worse on other quality measures (death rates, patient experience, star ratings)?
 2. **Patient mix:** Or do penalized hospitals mainly differ in who they treat (poorer, sicker patients)?
 
+## Key findings
+**In Texas, Medicare's readmission penalty neither identifies worse hospitals nor punishes hospitals for serving poor patients. It is a narrow measure that almost every hospital fails.**
+- **Quality:** penalized hospitals have the same death rates and patient safety scores as unpenalized ones. Their patient reviews are only slightly lower, and part of that gap is linked to survey response rates.
+- **Patient mix:** penalized hospitals do not treat more low-income patients or sit in sicker counties. CMS's peer groups largely cancel out the effect of poorer patients.
+- **Reach:** 71% of Texas hospitals are penalized (88% of those large enough to judge), so the label barely separates hospitals.
+
+Full results: [analysis-steps.md](analysis-steps.md#step-7-the-answer)
+
 ## Plan
 | Step | What I'll do | Data (CMS unless noted) |
 |---|---|---|
@@ -21,7 +29,7 @@ Does the HRRP readmission penalty accurately reflect hospital quality in Texas?
 | 4. Agreement | Compare the penalty with other quality measures | Complications and Deaths; Patient survey (HCAHPS); star ratings |
 | 5. Response bias | Check results with record-based measures only | Same as Step 4 |
 | 6. Patient mix | Compare the penalty with patient population and hospital type | HRRP Supplemental Data File; Hospital General Information; CDC PLACES |
-| 7. Conclusion | Answer the question, state limitations, build a dashboard | Tableau Public |
+| 7. Conclusion | Answer the question, state limitations, build a dashboard | All of the above; dashboard tool to be decided |
 
 Progress and results for each step: [analysis-steps.md](analysis-steps.md)
 
@@ -55,4 +63,4 @@ data/processed/    Combined table and results
 - [healthdata.gov](https://healthdata.gov/)
 
 ## Tools
-Google Sheets, Google Colab (Python; SQL via DuckDB), Tableau Public (planned)
+Google Sheets, Google Colab (Python; SQL via DuckDB), dashboard tool to be decided
