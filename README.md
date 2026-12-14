@@ -20,6 +20,8 @@ Does the HRRP readmission penalty accurately reflect hospital quality in Texas?
 
 Full results: [analysis-steps.md](analysis-steps.md#step-7-the-answer)
 
+![Power BI dashboard](images/10_powerbi_dashboard.png)
+
 ## Plan
 | Step | What I'll do | Data (CMS unless noted) |
 |---|---|---|
@@ -29,7 +31,7 @@ Full results: [analysis-steps.md](analysis-steps.md#step-7-the-answer)
 | 4. Agreement | Compare the penalty with other quality measures | Complications and Deaths; Patient survey (HCAHPS); star ratings |
 | 5. Response bias | Check results with record-based measures only | Same as Step 4 |
 | 6. Patient mix | Compare the penalty with patient population and hospital type | HRRP Supplemental Data File; Hospital General Information; CDC PLACES |
-| 7. Conclusion | Answer the question, state limitations, build a dashboard | All of the above; dashboard tool to be decided |
+| 7. Conclusion | Answer the question, state limitations, build a dashboard | All of the above; dashboard in Power BI |
 
 Progress and results for each step: [analysis-steps.md](analysis-steps.md)
 
@@ -51,7 +53,8 @@ Patient experience scores come from surveys and may contain response bias. To re
 analysis-steps.md  What was done at each step, with results and charts
 thinking-log.md    The questions I asked and how I worked through them
 notebooks/         Analysis code (Google Colab)
-images/            Charts
+images/            Charts and the dashboard screenshot
+dashboard/         Data file used for the Power BI dashboard
 data/raw/          CMS and CDC source files (public data; Texas rows only for the largest files)
 data/processed/    Combined table and results
 ```
@@ -63,4 +66,4 @@ data/processed/    Combined table and results
 - [healthdata.gov](https://healthdata.gov/)
 
 ## Tools
-Google Sheets, Google Colab (Python; SQL via DuckDB), dashboard tool to be decided
+Google Sheets, Google Colab (Python; SQL via DuckDB), Power BI (dashboard)

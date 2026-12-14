@@ -153,6 +153,13 @@ The patient survey was the strongest sign of agreement in Step 4, but the median
 - **The old complaint is mostly fixed.** Critics argued the penalty punishes hospitals for serving poor patients. In Texas, the peer-group rule CMS added largely handles this.
 - **The bigger issue is that the label says little.** When almost every hospital is penalized and the penalty does not track deaths or safety, it cannot tell good hospitals from bad ones. Hospital leaders should treat it as a readmission problem to manage, not a verdict on their overall quality.
 
+### Dashboard (Power BI)
+One page that tells the same story: the share of hospitals penalized, penalized vs unpenalized hospitals on patient survey, death rate and patient safety (Sub-question 1), and readmission ratio vs penalty by peer group (Sub-question 2), plus a searchable hospital list. Filters switch between all 268 hospitals and the 172 large enough to judge, and by ownership type. Penalized hospitals are always blue and unpenalized hospitals orange, and each chart title states its finding.
+
+![Power BI dashboard](images/10_powerbi_dashboard.png)
+
+Built in the Power BI service from [texas_hospitals_dashboard.xlsx](dashboard/texas_hospitals_dashboard.xlsx). A free Power BI account cannot share a live report, so the dashboard is shown here as a screenshot.
+
 ### Limitations
 - Correlation, not causation: the data is one snapshot, so it cannot show whether penalties make hospitals improve.
 - Texas only, and only the six conditions HRRP covers.

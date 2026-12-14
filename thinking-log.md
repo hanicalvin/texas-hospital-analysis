@@ -115,6 +115,9 @@ This log shows how I think through the project: the questions I ask, how I work 
 - **So what? What are we actually trying to say?** After Steps 4 to 6, the storyline felt lost in the details. → I rebuilt it as one line: setup (Medicare penalizes most hospitals, and critics have two complaints), question (is "penalized" a fair label for "worse hospital"?), two tests (does the penalty match other quality measures; is it driven by poor patients?), and one answer.
 - **Does the political side matter? Would this project mean something different under different administrations, and how would people in Texas healthcare see it?** → HRRP was created by the Affordable Care Act, the peer-group fix came from a bipartisan 2016 law, and the program is still running and being expanded. So the project is not about a party. It asks whether a government measure does what it says, which people on both sides care about.
 
+- **Power BI or Tableau for the dashboard?** → Power BI, because it is common in Texas corporate analytics roles. A free account cannot share a live report, so the portfolio shows a screenshot.
+- **My first dashboard looked too plain next to the examples online. What should change?** → Not decoration. Chart titles that state the finding, one color for penalized and one for unpenalized hospitals in every chart, and a light background so the charts read as cards. Nothing over the top.
+
 ### Decisions
 - State the answer in one sentence and support it with the two tests and how widely the penalty is applied.
 - Keep political opinions out of the README and LinkedIn post and keep the framing neutral and data-first.
