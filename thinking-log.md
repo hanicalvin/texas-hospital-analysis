@@ -4,7 +4,7 @@ This log records how I think through this project: the questions I asked, what I
 
 ---
 
-## Checkpoint 1 (2026-12-14): From "I want to learn healthcare" to a project question
+## Checkpoint 1: From "I want to learn healthcare" to a project question
 
 ### Starting point: what I didn't know
 - I decided to focus on healthcare, but I didn't know the basics of the US healthcare system: Medicare vs. private insurance, who actually pays hospitals, what CMS is, or how hospitals and doctors get paid.

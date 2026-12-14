@@ -5,7 +5,7 @@
 > Status: work in progress (planning stage)
 
 ## Background
-Under Medicare's Hospital Readmissions Reduction Program (HRRP), hospitals with more 30-day readmissions than expected receive lower Medicare payments. About 80% of US hospitals are penalized for fiscal 2027. Critics argue the penalty may partly reflect the kinds of patients a hospital serves (poorer, sicker patients) rather than the quality of its care.
+Under Medicare's Hospital Readmissions Reduction Program (HRRP), hospitals with more 30-day readmissions than expected receive lower Medicare payments. About 80% of US hospitals are penalized for fiscal 2027 ([Healthcare Dive, "Medicare penalizes more hospitals for readmissions"](https://www.healthcaredive.com/news/hospital-readmission-reduction-program-penalties-rise-2027-cms/832473/)). Critics argue the penalty may partly reflect the kinds of patients a hospital serves (poorer, sicker patients) rather than the quality of its care.
 
 ## Main question
 Does the HRRP readmission penalty accurately reflect hospital quality in Texas?
