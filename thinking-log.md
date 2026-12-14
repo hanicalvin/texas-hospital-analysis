@@ -49,3 +49,44 @@ This log records how I think through this project: the questions I asked, what I
 
 ### Next step
 - Download Hospital General Information from the CMS Provider Data Catalog and look at Texas hospitals.
+
+---
+
+## Checkpoint 2: Exploring the data (Steps 1 and 2)
+
+### Step 1: Hospital General Information
+- Imported the CMS file into Google Sheets and used filters to explore it.
+- 5,435 hospitals nationwide; 470 in Texas.
+- Texas has 9 hospital types and 10 ownership types.
+- 253 of the 470 Texas hospitals have no star rating ("Not Available"); 217 have one.
+- Realized HRRP applies only to general acute care hospitals. Psychiatric, critical access, children's and cancer hospitals are not in the program, so comparing them would be misleading.
+- My comparison group is the 286 Texas acute care hospitals. 86 of them have no star rating, which leaves 200 with a rating.
+- Lesson: the data you start with is not the data you analyze. Defining the right group early prevents wrong comparisons later.
+
+### Step 2: HRRP data
+- The file has one row per hospital per condition (long format), unlike the general file's one row per hospital.
+- 1,704 Texas rows = 284 hospitals x 6 conditions.
+- 284 hospitals in HRRP vs. 286 acute care hospitals: close, but they may not be the same set. I'll check which hospitals match when I join the files in Step 3.
+- Excess Readmission Ratio (ERR) in Texas: 445 rows above 1, 453 below 1, none exactly 1, and 806 with no ratio (mostly too few cases for that condition).
+- Texas ERRs range from 0.57 to 1.48. Rows above 1 average about 1.06.
+- The data period is July 2021 to June 2024, which is the fiscal 2026 program, not the fiscal 2027 program from the article. I need to state which year I use.
+
+### Questions I asked
+- **"What do Expected and Predicted readmission rates mean?"**
+  Expected: how many of this hospital's patients would come back at an average hospital, based on the patients' age and other illnesses (not income). Predicted: how many would come back at this hospital, given its own performance, with chance swings smoothed out. ERR = predicted / expected, so both use the same patients and the remaining difference is the hospital.
+- **"Someone had to decide these rules and organize a huge amount of data to build them."**
+  The measures were developed for CMS by Yale's Center for Outcomes Research and Evaluation (CORE), using millions of Medicare records.
+- **"Is an ERR of 1.02 good or bad? It depends on how other hospitals score."**
+  A number needs context: the distribution across hospitals. CMS compares each hospital with the median of its peer group, not with a fixed cutoff. I checked the Texas range myself: 1.02 is slightly worse than expected but ordinary, while 1.48 is an outlier.
+
+### Mistakes I caught
+- Counted the header row as a hospital (471 instead of 470).
+- The Sheets status bar count includes the header text, so my ERR counts were one too high (446 and 454 instead of 445 and 453).
+- Temporary filter views replaced each other, so one set of counts was nationwide instead of Texas. Fixed by keeping all column filters in one Texas filter.
+
+### Decisions
+- Analyze Texas acute care hospitals.
+- Move penalty amounts and dual proportion (from the HRRP Supplemental Data File) to Step 6, where they are needed.
+
+### Next step
+- Step 3: join the files on Facility ID to get one row per hospital.
