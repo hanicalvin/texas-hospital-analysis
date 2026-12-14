@@ -32,7 +32,10 @@ Patient experience scores come from surveys and may contain response bias. To re
 - Correlation, not causation
 - HRRP covers only six conditions
 - Readmission data is from the fiscal 2026 program (July 2021 to June 2024), not fiscal 2027
-- Possible response bias in patient surveys
+- Possible response bias in patient surveys (median response rate 17%)
+- The measures cover different time periods: readmissions 2021-2024, deaths 2022-2025, patient survey 2025
+- The CMS overall star rating partly includes readmissions
+- Many unpenalized hospitals are too small to be judged by the program
 
 ## Repository structure
 ```
@@ -40,11 +43,13 @@ analysis-steps.md  What was done at each step, with results and charts
 thinking-log.md    The questions I asked and how I worked through them
 notebooks/         Analysis code (Google Colab)
 images/            Charts
-data/raw/          CMS source files (public data)
+data/raw/          CMS source files (public data; Texas rows only for the largest files)
+data/processed/    Combined table and results
 ```
 
 ## Data sources
-- [CMS Provider Data Catalog](https://data.cms.gov/provider-data/): Hospital General Information; Hospital Readmissions Reduction Program
+- [CMS Provider Data Catalog](https://data.cms.gov/provider-data/): Hospital General Information; Hospital Readmissions Reduction Program; Complications and Deaths - Hospital; Patient survey (HCAHPS) - Hospital
+- [CMS FY 2026 IPPS Final Rule](https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/fy-2026-ipps-final-rule-home-page): Hospital Readmissions Reduction Program Supplemental Data File
 - [healthdata.gov](https://healthdata.gov/)
 
 ## Tools

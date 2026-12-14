@@ -59,3 +59,25 @@ This log shows how I think through the project: the questions I ask, how I work 
 - Analyze Texas acute care hospitals that appear in both files.
 - Note that the readmission data is from the fiscal 2026 program, not 2027.
 - Move penalty amounts and the low-income patient share (dual proportion) to Step 6, where they are needed.
+
+---
+
+## Checkpoint 3: Combining the data and the first comparison (Steps 3 and 4)
+
+### Questions I asked
+- **How do I turn six condition rows into one readmission number per hospital?** → Options were the average ratio, the number of conditions above 1, or the actual penalty. I chose the actual penalty, because my question is about the penalty itself.
+- **Should other hospital features count, like the birthing-friendly designation? In my work at a dermatology clinic, service matters a lot. Does it not matter in hospitals?** → It does matter, and it is already in the plan: the patient survey (HCAHPS) is the service measure. The birthing-friendly designation is about maternity programs, which has nothing to do with the six HRRP conditions, so I left it out. Rule I took from this: include a column only if I can say why it relates to the question.
+- **Why these three quality measures?** → They look at quality from different angles and different sources: deaths (records), patient experience (survey), and an overall score (a mix). Thinking this through showed a problem: the CMS overall star rating already includes readmissions, so part of its agreement with the penalty is built in.
+- **What does "combining" actually do, and why are there 268 hospitals?** → Matching rows across files by hospital ID, like matching customers across spreadsheets. The penalty file decides who is in the table, and the other files fill in what they have.
+- **Why reshape the death and survey files first?** → They have one row per hospital per measure. Joining them directly would copy each hospital's information many times, so the needed measures became columns first (a pivot).
+- **Do I need SQL for this?** → No, Python or XLOOKUP can do the same matching. XLOOKUP is a join one column at a time. I chose SQL because it joins whole tables at once and is the skill analyst roles ask for.
+
+### What the results taught me
+- Patient survey response rates are low (median 17%), which backed up my response-bias concern with data.
+- "Not penalized" did not mean "good": many of those hospitals were too small to be judged. Comparing all hospitals would have compared small hospitals with large ones, so I repeated the comparison with hospitals large enough to judge.
+
+### Decisions
+- Use the actual penalty, not an average of ratios.
+- Use the hospital-wide death rate as the main death measure, because it covers 96% of hospitals.
+- Compare hospitals with at least 3 eligible conditions so both groups can be judged fairly.
+- Keep Texas-only versions of the large CMS files in the repository.
